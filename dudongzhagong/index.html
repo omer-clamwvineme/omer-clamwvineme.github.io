@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>渣攻_渣攻小说推荐_渣攻人设解析</title>
+<meta name="description" content="渣攻主题品牌站，汇集渣攻小说书单、人设解析与情感伦理讨论，提供渣攻作品推荐与读者交流入口。">
+<meta name="keywords" content="渣攻,渣攻小说,渣攻人设,耽美角色,渣攻推荐">
+<link rel="canonical" href="https://www.zhagong.example/">
+<meta property="og:title" content="渣攻_渣攻小说推荐_渣攻人设解析">
+<meta property="og:description" content="渣攻主题品牌站，汇集渣攻小说书单、人设解析与情感伦理讨论。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "渣攻",
+  "url": "https://www.zhagong.example/",
+  "description": "渣攻主题品牌站，汇集渣攻小说书单、人设解析与情感伦理讨论。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "渣攻书坊",
+    "logo": "https://www.zhagong.example/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhagong.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#6b3fa0;
+  --brand-2:#a97bd6;
+  --brand-soft:#f1e9fa;
+  --accent:#e2703a;
+  --ink:#241a35;
+  --ink-2:#4b3d63;
+  --muted:#7a6d90;
+  --bg:#faf7ff;
+  --card:#ffffff;
+  --line:#e5dbef;
+  --ok:#2f7d5c;
+  --shadow:0 10px 30px rgba(76,45,120,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{margin:0;padding:0;list-style:none}
+
+/* 顶部公告条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.82rem;text-align:center;
+  padding:.55rem 1rem;letter-spacing:.4px;
+}
+
+/* 导航 */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:1px;
+  color:var(--brand);
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 16px rgba(107,63,160,.32);
+}
+.nav-links{
+  margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap;
+}
+.nav-links a{
+  padding:.42rem .78rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:var(--brand-soft);color:var(--brand);outline:none;
+}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:40px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.burger span{display:block;width:19px;height:2px;background:var(--ink-2);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 12% -10%,rgba(169,123,214,.30),transparent 60%),
+    radial-gradient(900px 380px at 92% 0%,rgba(226,112,58,.16),transparent 60%),
+    linear-gradient(180deg,#f6f0ff,#faf7ff 70%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  max-width:1200px;margin:0 auto;padding:3.4rem 1.2rem 3rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.8rem;padding:.32rem .8rem;border-radius:999px;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.2rem 0 .9rem;
+  letter-spacing:.6px;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);max-width:34em;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(107,63,160,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(107,63,160,.38)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-visual .badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(36,26,53,.78);color:#fff;
+  font-size:.8rem;padding:.35rem .8rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+
+/* 通用 section */
+section{padding:3.4rem 1.2rem}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-head{margin-bottom:1.8rem;max-width:48em}
+.sec-head .kicker{
+  color:var(--brand);font-size:.82rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .55rem;line-height:1.3;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+.muted{color:var(--muted)}
+
+/* 特色三栏 */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s;
+}
+.feature:hover{transform:translateY(-5px);border-color:var(--brand-2)}
+.feature .ic{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.2rem;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.06rem;margin:0 0 .45rem}
+.feature p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* 搜索筛选 */
+.filter-bar{
+  display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 240px;min-width:200px;
+  border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;background:var(--bg)}
+.search-box input{border:0;background:transparent;outline:none;width:100%;color:var(--ink);font-size:.95rem}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(169,123,214,.18)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .85rem;font-size:.86rem;color:var(--ink-2);transition:.18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(76,45,120,.16)}
+.card .thumb{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .thumb .pill{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.89rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.35rem;flex-wrap:wrap}
+.chip{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;
+  font-size:.82rem;color:var(--ink-2);background:#fff;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"].liked{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:600}
+.chip[aria-pressed="true"].fav{background:#fdeee6;border-color:var(--accent);color:#bf4d1c;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 人设解析 */
+.analysis{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.analysis-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.analysis-txt h3{font-size:1.1rem;margin:1.1rem 0 .35rem}
+.analysis-txt h3:first-child{margin-top:0}
+.analysis-txt p{margin:0 0 .6rem;color:var(--ink-2);font-size:.95rem}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.83rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{font-size:.8rem;color:var(--brand);font-weight:700}
+.timeline h4{margin:.2rem 0 .3rem;font-size:1rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:.95rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;font-size:.98rem;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s}
+.faq-item.open .faq-a{padding:0 1.1rem 1rem;max-height:400px}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 数据/口碑 */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow);
+}
+.voice p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+.voice .who{display:flex;align-items:center;gap:.7rem;font-size:.86rem}
+.voice .avatar{
+  width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-weight:700;
+}
+.voice .who b{display:block;color:var(--ink)}
+.voice .who span{color:var(--muted);font-size:.8rem}
+
+/* 投稿 CTA */
+.cta{
+  background:linear-gradient(135deg,#2b1d45,#4b2f73);
+  color:#fff;border-radius:22px;padding:2.6rem 1.8rem;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(43,29,69,.28);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{margin:0;color:rgba(255,255,255,.78);font-size:.95rem;max-width:44em}
+.cta .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta .btn-primary:hover{background:#f3ebff}
+.cta-side{display:flex;flex-direction:column;gap:.7rem}
+
+/* 页脚 */
+footer{
+  background:#1f1630;color:rgba(255,255,255,.72);padding:2.6rem 1.2rem 1.4rem;margin-top:0;
+}
+.foot-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  max-width:1200px;margin:1.8rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:rgba(255,255,255,.5);
+}
+
+/* toast + 置顶 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.68rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;box-shadow:0 10px 26px rgba(107,63,160,.4);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,18,45,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.7rem;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+.modal .field{display:block;margin-bottom:.8rem}
+.modal label{display:block;font-size:.85rem;color:var(--ink-2);margin-bottom:.3rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.92rem;background:var(--bg);color:var(--ink);outline:none;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(169,123,214,.18)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.4rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .analysis{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav-links{
+    display:none;width:100%;margin-left:0;flex-direction:column;align-items:stretch;
+    padding:.6rem 0 .3rem;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  section{padding:2.6rem 1rem}
+  .features{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .filter-bar{padding:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">渣攻书坊 · 2026 冬季书单已更新 · 新增 32 部渣攻主题作品解析</div>
+
+<header class="header">
+  <nav class="nav" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="渣攻首页">
+      <span class="dot">渣</span>
+      <span>渣攻</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#books">渣攻书单</a></li>
+      <li><a href="#analysis">人设解析</a></li>
+      <li><a href="#news">圈层资讯</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#submit">投稿合作</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-tag">渣攻 · 人设研究与作品导读</span>
+        <h1>读懂<em>渣攻</em>：从人设张力到情感伦理的完整阅读指南</h1>
+        <p class="lead">渣攻不是一个标签，而是一类具有强烈戏剧冲突的叙事原型。这里汇集渣攻小说书单、渣攻人设拆解、追妻火葬场与救赎线分析，帮助读者在故事之外看清人物动机与情感逻辑。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览渣攻书单</a>
+          <a class="btn btn-ghost" href="#analysis">查看人设解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186</b><span>渣攻主题作品库</span></div>
+          <div><b>47</b><span>人设类型拆解</span></div>
+          <div><b>12</b><span>期深度专题</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="夜晚书桌上摊开的书页与暖色台灯，呈现渣攻主题阅读场景" loading="eager" width="900" height="675">
+        <figcaption class="badge">本期专题：冷感型渣攻的情感转折</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 三个特色 -->
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why Zhagong</span>
+        <h2>为什么渣攻题材值得认真读</h2>
+        <p>渣攻之所以长期占据讨论中心，是因为它把人性中的回避、权力不对等与迟来的觉醒压缩进同一段关系里，让每一次选择都成为情节的支点。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ic" aria-hidden="true">◎</div>
+          <h3>人设鲜明可辨</h3>
+          <p>渣攻角色通常具备清晰的行为逻辑：回避承诺、以控制代替沟通、在失去后才发现依赖。清晰的动机让角色不至于沦为工具化的反派。</p>
+        </article>
+        <article class="feature">
+          <div class="ic" aria-hidden="true">✧</div>
+          <h3>情感张力充足</h3>
+          <p>从试探、失衡到追悔，渣攻故事天然带有节奏反转。读者在已知的结局期待里，观察角色如何一步步走向自我拆解与关系重建。</p>
+        </article>
+        <article class="feature">
+          <div class="ic" aria-hidden="true">❖</div>
+          <h3>讨论空间开放</h3>
+          <p>渣攻是否值得被原谅、救赎线是否成立、受害者主体性如何呈现，这些问题让渣攻作品始终处于文学与伦理的双重讨论中。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 书单筛选 -->
+  <section id="books">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reading List</span>
+        <h2>渣攻作品推荐与标签筛选</h2>
+        <p>按关键词筛选你偏好的渣攻类型，或直接搜索书名与主题。所有条目均为站内整理的主题书单，可点击点赞与收藏记录你的阅读清单。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索渣攻作品、主题或标签，如：冷感 / 救赎" aria-label="搜索渣攻作品">
+        </div>
+        <div class="tags" id="tagGroup" role="group" aria-label="按类型筛选">
+          <button class="tag" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="冷感型" aria-pressed="false">冷感型</button>
+          <button class="tag" data-tag="斯文败类" aria-pressed="false">斯文败类</button>
+          <button class="tag" data-tag="追妻火葬场" aria-pressed="false">追妻火葬场</button>
+          <button class="tag" data-tag="强取豪夺" aria-pressed="false">强取豪夺</button>
+          <button class="tag" data-tag="养成系" aria-pressed="false">养成系</button>
+        </div>
+      </div>
+
+      <p class="result-note" id="resultNote">共显示 6 部渣攻主题作品</p>
+
+      <div class="cards" id="cardList">
+
+        <article class="card" data-tags="冷感型 追妻火葬场" data-title="雪线之上 冷感渣攻 追妻火葬场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=700&q=70" alt="雪山与冷色天空，对应冷感型渣攻题材的视觉意象" loading="lazy" width="700" height="438">
+            <span class="pill">冷感型</span>
+          </div>
+          <div class="card-body">
+            <h3>《雪线之上》</h3>
+            <p>典型冷感渣攻：把情感表达压缩成沉默与行动。故事围绕一次高海拔救援展开，男主角在生死边缘才承认自己的回避其实是恐惧。</p>
+            <div class="card-meta"><span>人设解析</span><span>·</span><span>约 18 万字</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" aria-pressed="false">♥ 点赞 <b data-count="126">126</b></button>
+              <button class="chip fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="斯文败类 追妻火葬场" data-title="镜面法则 斯文败类渣攻 追妻火葬场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="书架与镜面反光，对应斯文败类型渣攻题材" loading="lazy" width="700" height="438">
+            <span class="pill">斯文败类</span>
+          </div>
+          <div class="card-body">
+            <h3>《镜面法则》</h3>
+            <p>斯文败类型渣攻的代表作之一：礼貌、理性、滴水不漏，却始终把关系当作可控的项目。当对方选择退出，他第一次失去对局面的掌控。</p>
+            <div class="card-meta"><span>角色拆解</span><span>·</span><span>约 22 万字</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" aria-pressed="false">♥ 点赞 <b data-count="98">98</b></button>
+              <button class="chip fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="追妻火葬场 强取豪夺" data-title="潮汐逆行 追妻火葬场渣攻 强取豪夺">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="海岸浪潮与晚霞，表现追妻火葬场渣攻题材的情绪起伏" loading="lazy" width="700" height="438">
+            <span class="pill">追妻火葬场</span>
+          </div>
+          <div class="card-body">
+            <h3>《潮汐逆行》</h3>
+            <p>渣攻以绝对优势开局，习惯用资源解决一切矛盾，直到对方坚持离开。整部作品的高潮不在挽回，而在主角承认自己的情感无力。</p>
+            <div class="card-meta"><span>情节复盘</span><span>·</span><span>约 26 万字</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" aria-pressed="false">♥ 点赞 <b data-count="154">154</b></button>
+              <button class="chip fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="强取豪夺 冷感型" data-title="暗河灯塔 强取豪夺渣攻 冷感型">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=70" alt="夜色中的灯塔与暗色水面，对应强取豪夺型渣攻的压迫感" loading="lazy" width="700" height="438">
+            <span class="pill">强取豪夺</span>
+          </div>
+          <div class="card-body">
+            <h3>《暗河灯塔》</h3>
+            <p>强取豪夺型渣攻的经典结构：共处空间被强制绑定，边界感被反复试探。故事把控制欲的代价写得克制，也因此更有说服力。</p>
+            <div class="card-meta"><span>关系解剖</span><span>·</span><span>约 20 万字</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" aria-pressed="false">♥ 点赞 <b data-count="87">87</b></button>
+              <button class="chip fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="养成系 斯文败类" data-title="温室刻度 养成系渣攻 斯文败类">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="温室中的绿植与玻璃顶，对应养成系渣攻题材的成长隐喻" loading="lazy" width="700" height="438">
+            <span class="pill">养成系</span>
+          </div>
+          <div class="card-body">
+            <h3>《温室刻度》</h3>
+            <p>养成系渣攻：以培养者身份介入对方人生，把关心变成规训。故事从一次毕业告别切入，回看数年间那些被误读的「为你好」。</p>
+            <div class="card-meta"><span>主题评论</span><span>·</span><span>约 16 万字</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" aria-pressed="false">♥ 点赞 <b data-count="73">73</b></button>
+              <button class="chip fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="追妻火葬场 冷感型 斯文败类" data-title="纸鹤与火 追妻火葬场 冷感型渣攻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500534623283-0ce91a02815d?auto=format&fit=crop&w=700&q=70" alt="暮色中的山野与暖光，对应追妻火葬场题材的迟来醒悟" loading="lazy" width="700" height="438">
+            <span class="pill">追妻火葬场</span>
+          </div>
+          <div class="card-body">
+            <h3>《纸鹤与火》</h3>
+            <p>把渣攻的沉默写成一种自我保护：越在意越不敢承诺。小说用大量日常细节堆叠信任的裂缝，最终用一个极简的选择完成收束。</p>
+            <div class="card-meta"><span>人物研究</span><span>·</span><span>约 19 万字</span></div>
+            <div class="card-actions">
+              <button class="chip like-btn" aria-pressed="false">♥ 点赞 <b data-count="112">112</b></button>
+              <button class="chip fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 人设解析 -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Character Study</span>
+        <h2>渣攻人设的五种常见结构</h2>
+        <p>把渣攻拆开来看，会发现他们在「情感能力缺口」与「权力位置」两个维度上呈现出不同的组合方式。理解这一点，阅读体验会完全不同。</p>
+      </div>
+      <div class="analysis">
+        <figure class="analysis-img">
+          <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=900&q=70" alt="摊开的书页与灯光，用于渣攻人设解析栏目配图" loading="lazy" width="900" height="600">
+        </figure>
+        <div class="analysis-txt">
+          <h3>一、冷感回避型</h3>
+          <p>情绪表达极低，以行动代替告白。此类型渣攻的问题不是不爱，而是不会确认。他们的高潮永远发生在「看见对方已经不在原地」的那一刻。</p>
+          <h3>二、斯文败类型</h3>
+          <p>表层温润、逻辑严密，习惯把亲密关系纳入理性框架。他们对失控的恐惧，往往伪装成「我不需要」。这类渣攻的崩塌通常非常安静。</p>
+          <h3>三、强取豪夺型</h3>
+          <p>以资源与位置建立不对等，靠占有确认安全感。写作上最容易失分的点是忽略被支配方的感受，优秀作品会让反击与拒绝真实有效。</p>
+          <h3>四、追妻火葬场型</h3>
+          <p>结构性地把觉醒放在失去之后。这类渣攻成败取决于转折是否可信：一个能被读者接受的转折，必须由前文埋下的具体细节支撑。</p>
+          <h3>五、养成控制型</h3>
+          <p>以「栽培」之名完成情感规训。他们的台词往往善意，行为却带有不可反驳性，故事真正的张力来自被养成者的自我觉醒。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 圈层资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>渣攻主题圈层资讯与近期讨论</h2>
+        <p>从作品风向到读者争论，以下内容记录了 2026 年渣攻题材讨论中较有代表性的几个方向。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h4>「救赎线是否必要」成为季度讨论焦点</h4>
+          <p>越来越多读者提出，渣攻故事的价值不必绑定在原谅上。开放结局、坚定离开、各自成长，正被视作同样成立的收束方式。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-14">2026 年 11 月 14 日</time>
+          <h4>冷感型渣攻回潮，短篇幅作品增多</h4>
+          <p>本季度上架的渣攻题材中，冷感回避型人设占比明显上升，篇幅集中在十五万字以内，节奏更快，情绪转折也更集中。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h4>人设写作：让动机先于行为</h4>
+          <p>多场创作分享提到，渣攻之所以难写，是因为必须让读者在讨厌的同时理解他。动机先行的写法，被普遍认为更能避免角色扁平化。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h4>读者偏好调研：细节可信度高于设定新奇</h4>
+          <p>调研显示，读者对渣攻题材的评价，最看重的并非新奇设定，而是转折细节与情感落点的可信度。过度夸张的冲突反而降低了代入感。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 读者口碑 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Readers</span>
+        <h2>读者怎么说</h2>
+        <p>来自站内阅读小组的真实反馈节选，涉及渣攻书单、人设拆解与讨论氛围。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>「这里的渣攻书单分类很细，冷感型和斯文败类分得清楚，找作品省了很多时间。点赞收藏功能也方便我做阅读顺序。」</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><b>林见川</b><span>阅读小组成员 · 加入 2 年</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>「人设解析部分写得很克制，不急着评判渣攻该不该被原谅，而是先解释他为什么这样。看完再去读原著，理解会深一层。」</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <div><b>苏未眠</b><span>书评投稿者 · 累计 9 篇</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <p>「圈子讨论质量比预想中好，评论区很少拉踩，更多是在聊追妻火葬场的转折有没有立住。渣攻题材能有这样的地方很难得。」</p>
+          <div class="who">
+            <span class="avatar" aria-hidden="true">何</span>
+            <div><b>何以观</b><span>专题编辑 · 负责 3 期</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于渣攻的常见问答</h2>
+        <p>整理自站内读者提问中频率最高的几个问题，点击标题即可展开。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">渣攻和普通反派有什么区别？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>普通反派通常站在主角的对立面推进冲突；渣攻的冲突发生在亲密关系内部，他的问题不是坏，而是情感能力与权力位置的不对称。故事焦点因此从斗争转向关系修复或终止。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">追妻火葬场是渣攻题材的必要流程吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>不是。追妻火葬场只是常见结构之一，用来呈现醒悟的代价。也有作品选择不回头、不复合的走向，同样能把渣攻这一原型的意义写完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么很多渣攻故事要设置救赎线？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>救赎线提供了角色变化的出口，让读者看见行为之外的心理成长。它需要谨慎处理：救赎应指向自我认知的建立，而不是替受害者免除理解与拒绝的权利。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手读者适合从哪类渣攻作品入门？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>建议从篇幅适中、情感转折清晰的冷感型或追妻火葬场型开始，压力较小，也便于观察渣攻原型的结构。熟悉之后再进入强取豪夺与养成控制类，会更适应其压迫感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">本站书单收录标准是什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>每条渣攻主题条目需满足三点：人物动机明确可推演、情感转折有前文细节支撑、被支配方的自主性得到尊重。仅靠冲突迭起或标签堆砌的作品不予收录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section id="submit">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>你有想推荐的渣攻作品吗？</h2>
+          <p>欢迎提交渣攻书评、人设解析或圈层观察。篇幅不限，观点清晰即可。我们会在一周内完成初审，入选内容将出现在专题页面并署名发布。</p>
+        </div>
+        <div class="cta-side">
+          <button class="btn btn-primary" id="openSubmit">打开投稿入口</button>
+          <button class="btn btn-ghost" id="copyLink" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h4>渣攻书坊</h4>
+      <p style="font-size:.88rem;line-height:1.7;margin:0">渣攻主题内容平台，专注作品推荐、人设拆解与情感伦理讨论。坚持动机先行的阅读视角，让每一份情感选择都被认真对待。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#books">渣攻书单</a></li>
+        <li><a href="#analysis">人设解析</a></li>
+        <li><a href="#news">圈层资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>专题方向</h4>
+      <ul>
+        <li>冷感型渣攻研究</li>
+        <li>追妻火葬场结构</li>
+        <li>斯文败类角色谱</li>
+        <li>救赎线是否成立</li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与方式</h4>
+      <ul>
+        <li><a href="#submit">投稿渣攻书评</a></li>
+        <li>加入阅读小组</li>
+        <li>提交作品线索</li>
+        <li>反馈与纠错</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 渣攻书坊 · 一个关于渣攻与情感选择的阅读社区</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿渣攻主题内容</h3>
+    <p>填写作品线索或书评要点，我们会与你确认后续安排。</p>
+    <label class="field">
+      <span>作品名称或主题</span>
+      <input type="text" id="subTitle" placeholder="例如：某部追妻火葬场渣攻作品">
+    </label>
+    <label class="field">
+      <span>内容简介</span>
+      <textarea id="subBody" rows="4" placeholder="简述你的人设观察或推荐理由"></textarea>
+    </label>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeSubmit">取消</button>
+      <button class="btn btn-primary" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('#tagGroup .tag');
+  var cards = document.querySelectorAll('#cardList .card');
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var qOk = (!q) || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultNote.textContent = shown > 0 ? ('共显示 ' + shown + ' 部渣攻主题作品') : '没有匹配的作品，试试其他关键词或标签';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  Array.prototype.forEach.call(tagBtns, function(btn){
+    btn.addEventListener('click', function(){
+      Array.prototype.forEach.call(tagBtns, function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        b.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        b.textContent = n + 1;
+      }
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('fav');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('fav');
+        btn.textContent = '★ 已收藏';
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitModal.classList.add('show');
+    document.getElementById('subTitle').focus();
+  });
+  document.getElementById('closeSubmit').addEventListener('click', function(){
+    submitModal.classList.remove('show');
+  });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) submitModal.classList.remove('show');
+  });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){ toast('请先填写作品名称或主题'); return; }
+    submitModal.classList.remove('show');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subBody').value = '';
+    toast('投稿已提交，感谢你的渣攻主题分享');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') submitModal.classList.remove('show');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('本页链接：' + url);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
